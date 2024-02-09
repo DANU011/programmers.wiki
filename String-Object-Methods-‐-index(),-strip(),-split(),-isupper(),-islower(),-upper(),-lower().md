@@ -13,19 +13,19 @@
 > ```python
 > # 리스트에서의 index() 메서드 예제
 > my_list = ['apple', 'banana', 'orange', 'banana', 'grape']
-
+>
 > # 'banana'의 인덱스를 찾음
 > banana_index = my_list.index('banana')
 > print(banana_index)  # 출력: 1
-
+>
 > # 'orange'의 인덱스를 찾음
 > orange_index = my_list.index('orange')
 > print(orange_index)  # 출력: 2
-
+>
 > # 'grape'의 인덱스를 찾음
 > grape_index = my_list.index('grape')
 > print(grape_index)  # 출력: 4
-
+>
 > # 리스트에 존재하지 않는 값의 인덱스를 찾으려고 하면 ValueError가 발생함
 > try:
 >     index = my_list.index('melon')
