@@ -57,7 +57,7 @@
 > # strip() 메서드 예제
 > text = "   Hello, world!   "
 > print(text.strip())  # 양쪽 공백 제거, 출력: "Hello, world!"
-
+>
 > # 특정 문자 제거 예제
 > text_with_symbols = "***Hello, world!***"
 > print(text_with_symbols.strip("*"))  # 양쪽 '*' 제거, 출력: "Hello, world!"
@@ -87,6 +87,7 @@
 > ```python
 > text = "HELLO"
 > print(text.isupper())  # 출력:True
+>
 > text = "Hello"
 > print(text.isupper())  # 출력:False
 
@@ -102,7 +103,7 @@
 > string1 = "hello"
 > string2 = "Hello"
 > string3 = "123abc"
-
+>
 > print(string1.islower())  # 출력: True
 > print(string2.islower())  # 출력: False
 > print(string3.islower())  # 출력: True
@@ -117,10 +118,10 @@
 > ```python
 > # upper()와 lower() 메서드 사용 예제
 > my_string = "Hello, World!"
-
+>
 > upper_case = my_string.upper()
 > lower_case = my_string.lower()
-
+>
 > print("Upper case:", upper_case)  # 출력: "HELLO, WORLD!"
 > print("Lower case:", lower_case)  # 출력: "hello, world!"
 
