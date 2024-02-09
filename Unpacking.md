@@ -4,8 +4,8 @@
 
 예를 들어, 아래의 코드에서 '*string'은 문자열 "abcde"를 각 문자('a', 'b', 'c', 'd', 'e')로 언패킹합니다.
 
-```python
-string = "abcde"
-print(*string, sep="\n")
+> ```python
+> string = "abcde"
+> print(*string, sep="\n")
 
 따라서 *string을 사용하여 문자열을 언패킹하면 각 문자가 개별적으로 print() 함수에 전달되어 원하는 출력 형식을 얻을 수 있습니다.
