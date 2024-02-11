@@ -2,7 +2,7 @@
 
 예제 :
 
-```python
+> ```python
 > my_list = ['apple', 'banana', 'orange']
 >
 > for index, value in enumerate(my_list):
