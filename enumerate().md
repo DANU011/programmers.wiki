@@ -7,12 +7,13 @@
 >
 > for index, value in enumerate(my_list):
 >     print("Index:", index, "Value:", value)
->
-> # 이 코드는 my_list 리스트의 각 요소와 해당 요소의 인덱스를 출력합니다. 출력 결과는 다음과 같습니다:
-> 
-> # Index: 0 Value: apple
-> # Index: 1 Value: banana
-> # Index: 2 Value: orange
+
+이 코드는 my_list 리스트의 각 요소와 해당 요소의 인덱스를 출력합니다. 출력 결과는 다음과 같습니다:
+
+> ```diff 
+> Index: 0 Value: apple
+> Index: 1 Value: banana
+> Index: 2 Value: orange
 
 여기서 enumerate(my_list)는 각 요소와 해당 요소의 인덱스를 순회 가능한 객체로 만듭니다. 따라서 for 반복문에서 이를 순회하면서 index에는 인덱스가, value에는 요소가 할당됩니다.
 
