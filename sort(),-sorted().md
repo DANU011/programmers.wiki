@@ -30,7 +30,7 @@
 
 예제:
 
-```python
+> ```python
 # 오름차순 정렬
 > numbers = [3, 1, 4, 1, 5, 9, 2, 6, 5]
 > sorted_numbers = sorted(numbers)
@@ -53,7 +53,10 @@
 > print(reverse_sorted_words)  # 출력: ['date', 'cherry', 'banana', 'apple']
 > print(words)                 # 출력: ['apple', 'banana', 'cherry', 'date'] (원본 리스트는 변경되지 않음)
 
+# `sort(), sorted()와 문자열`
 sorted() 함수를 사용하면 원본 리스트를 변경하지 않고도 정렬된 새로운 리스트를 얻을 수 있습니다.
-
+sorted() 함수는 리스트의 메서드인 sort() 함수와 유사하지만, sorted()는 원본 리스트를 변경하지 않고 새로운 정렬된 리스트를 반환합니다. 
+반면에 sort()는 원본 리스트를 정렬하고 반환하지 않습니다.
+따라서 문자열에서 sort()를 사용하기 위해서는 문자열을 리스트로 변환한 후에 sort() 메서드를 호출할 수 있습니다.
 
 
