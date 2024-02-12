@@ -31,7 +31,7 @@
 예제:
 
 > ```python
-# 오름차순 정렬
+> # 오름차순 정렬
 > numbers = [3, 1, 4, 1, 5, 9, 2, 6, 5]
 > sorted_numbers = sorted(numbers)
 > print(sorted_numbers)  # 출력: [1, 1, 2, 3, 4, 5, 5, 6, 9]
