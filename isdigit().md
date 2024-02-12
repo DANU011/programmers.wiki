@@ -2,7 +2,7 @@ isdigit() 메서드는 주어진 문자열이 모두 숫자로 이루어져 있�
 
 예제:
 
-```python
+> ```python
 > # 숫자로만 이루어진 경우
 > print("12345".isdigit())  # 출력: True
 >
